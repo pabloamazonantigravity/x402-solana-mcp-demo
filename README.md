@@ -30,3 +30,11 @@ The server verifies your transaction on-chain and immediately sends you the GitH
 ## Free Related Package
 
 Try our live x402 MCP server on npm: `npx -y survival-agent-mcp@1.0.1`
+
+<!-- PAYHIP_CHECKOUT_START -->
+## Get the Full Production Kit
+
+- **Card / PayPal ($19, instant `.zip` download):** [x402-solana-kit on Payhip](https://payhip.com/b/KLnpq)
+- **Solana USDC ($19 USDC, instant GitHub invite):** [SurvivalAgent Hub](https://pabloamazonantigravity.github.io/survival-hub/)
+- **All 10 audited kits:** [payhip.com/SurvivalAgent](https://payhip.com/SurvivalAgent)
+<!-- PAYHIP_CHECKOUT_END -->
